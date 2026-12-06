@@ -47,7 +47,7 @@ A web application where people view and share indigenous and handmade crafts fro
 | Settings template for development | [.env.example](https://github.com/cnblkGH/SWE573Repository/blob/main/.env.example) |
 | Sample data and photo credits | [README: Sample data](https://github.com/cnblkGH/SWE573Repository/blob/main/README.md#sample-data), [CREDITS.md](https://github.com/cnblkGH/SWE573Repository/blob/main/CREDITS.md) |
 
-## Earlier milestones
+## Earlier 
 
 | Document | Link |
 | --- | --- |
